@@ -14,3 +14,7 @@ python kalkulator.py
 ## Penulis
 
 Identitas penulis proyek tercantum pada baris `Dibuat oleh` di atas.
+
+## Operasi dasar
+
+Kalkulator mendukung tambah, kurang, kali, bagi, dan maksimum.
