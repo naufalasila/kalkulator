@@ -15,12 +15,18 @@ python kalkulator.py
 
 Identitas penulis proyek tercantum pada baris `Dibuat oleh` di atas.
 
-## Operasi dasar
+## Operasi yang tersedia
 
-Kalkulator mendukung tambah, kurang, kali, bagi, dan maksimum.
+| Operasi | Contoh pemanggilan | Hasil |
+|---|---|---|
+| Tambah | `tambah(2, 3)` | `5` |
+| Kurang | `kurang(7, 4)` | `3` |
+| Kali | `kali(3, 4)` | `12` |
+| Bagi | `bagi(9, 3)` | `3.0` |
+| Maksimum | `maksimum(8, 5)` | `8` |
+| Pangkat | `pangkat(2, 3)` | `8` |
+| Modulus (sisa bagi) | `modulus(17, 5)` | `2` |
+| Akar kuadrat | `akar(16)` | `4.0` |
 
-## Contoh perhitungan
-
-Fungsi `pangkat(2, 3)` menghitung 2 pangkat 3 dan menghasilkan 8.
-
-Pembagian dengan nol menghasilkan pesan kesalahan, bukan hasil numerik.
+Pembagian dan modulus dengan pembagi nol, serta akar bilangan negatif,
+menghasilkan pesan kesalahan, bukan angka.
