@@ -21,4 +21,4 @@ Kalkulator mendukung tambah, kurang, kali, bagi, dan maksimum.
 
 ## Contoh perhitungan
 
-Untuk bilangan bulat, contoh pangkat: 2 pangkat 3 = 8.
+Fungsi `pangkat(2, 3)` menghitung 2 pangkat 3 dan menghasilkan 8.
