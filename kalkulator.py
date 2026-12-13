@@ -22,6 +22,12 @@ def bagi(a, b):
     return round(a / b, 2)
 
 
+def akar(a):
+    if a < 0:
+        return "Error: akar bilangan negatif"
+    return a ** 0.5
+
+
 
 def maksimum(a, b):
     return max(a, b)
@@ -36,4 +42,5 @@ if __name__ == "__main__":
     print(format_hasil("maks", 8, 5, maksimum(8, 5)))
     print(format_hasil("^", 2, 3, pangkat(2, 3)))
     print(format_hasil("%", 17, 5, modulus(17, 5)))
+    print("akar 16 =", akar(16))
 # Blok ini menjalankan contoh saat file dibuka sebagai program, bukan ketika modul diimpor.
