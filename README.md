@@ -18,3 +18,7 @@ Identitas penulis proyek tercantum pada baris `Dibuat oleh` di atas.
 ## Operasi dasar
 
 Kalkulator mendukung tambah, kurang, kali, bagi, dan maksimum.
+
+## Contoh perhitungan
+
+Contoh perpangkatan: 2 ^ 3 = 8.
