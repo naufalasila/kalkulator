@@ -1,5 +1,5 @@
 # Modul utilitas mengubah angka, operator, dan hasil menjadi satu baris teks untuk ditampilkan.
-from utilitas import format_hasil
+from utilitas import format_hasil, pangkat
 
 
 def tambah(a, b):
@@ -34,4 +34,5 @@ if __name__ == "__main__":
     print(format_hasil("*", 3, 4, kali(3, 4)))
     print(format_hasil("/", 9, 3, bagi(9, 3)))
     print(format_hasil("maks", 8, 5, maksimum(8, 5)))
+    print(format_hasil("^", 2, 3, pangkat(2, 3)))
 # Blok ini menjalankan contoh saat file dibuka sebagai program, bukan ketika modul diimpor.
