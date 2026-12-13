@@ -1,0 +1,1 @@
+Saat saya menjalankan git commit, versi kalkulator.py yang sudah saya siapkan tadi tersimpan di riwayat proyek.
