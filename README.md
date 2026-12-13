@@ -21,4 +21,4 @@ Kalkulator mendukung tambah, kurang, kali, bagi, dan maksimum.
 
 ## Contoh perhitungan
 
-Contoh perpangkatan: 2 pangkat 3 menghasilkan 8.
+Fungsi pangkat(2, 3) mengembalikan 8.
