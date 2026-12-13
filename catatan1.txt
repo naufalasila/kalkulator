@@ -1,0 +1,1 @@
+Saat saya menjalankan git add, Git menyiapkan kalkulator.py untuk commit berikutnya. Filenya sudah siap, tetapi belum masuk ke riwayat proyek.
