@@ -1,0 +1,3 @@
+# Kalkulator Sederhana
+
+jadi nanti kalkulator sederhana yang kubuat dari python ini, dimulai dari penjumlahan dua angka, baru sambil belajar juga untuk mencatat setiap perubahan proyek pakai git
