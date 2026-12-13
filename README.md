@@ -10,3 +10,7 @@ Dibuat oleh: Naufal Asila
 ```powershell
 python kalkulator.py
 ```
+
+## Penulis
+
+Identitas penulis proyek tercantum pada baris `Dibuat oleh` di atas.
