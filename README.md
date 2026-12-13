@@ -30,3 +30,5 @@ Identitas penulis proyek tercantum pada baris `Dibuat oleh` di atas.
 
 Pembagian dan modulus dengan pembagi nol, serta akar bilangan negatif,
 menghasilkan pesan kesalahan, bukan angka.
+Contohnya, `python -c "from kalkulator import akar; print(akar(-1))"`
+menampilkan `Error: akar bilangan negatif`.
