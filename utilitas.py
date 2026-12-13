@@ -1,3 +1,5 @@
+"""Pemformatan hasil dan operasi pangkat untuk kalkulator."""
+
 def format_hasil(operasi, a, b, hasil):
     return f'{a} {operasi} {b} = {hasil}'
 
