@@ -22,10 +22,16 @@ def bagi(a, b):
     return a / b
 
 
+
+def maksimum(a, b):
+    return max(a, b)
+
+
 if __name__ == "__main__":
     print("Kalkulator Praktikum Git")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
     print(format_hasil("-", 7, 4, kurang(7, 4)))
     print(format_hasil("*", 3, 4, kali(3, 4)))
     print(format_hasil("/", 9, 3, bagi(9, 3)))
+    print(format_hasil("maks", 8, 5, maksimum(8, 5)))
 # Blok ini menjalankan contoh saat file dibuka sebagai program, bukan ketika modul diimpor.
